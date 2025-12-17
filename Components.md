@@ -20,6 +20,10 @@ Core UI components for building interfaces.
 
 Button component
 
+### Preview
+
+![Button](../screenshots/Button-Primary.png)
+
 ### Props
 
 | Prop | Type | Required | Description |
@@ -53,6 +57,10 @@ Button({
 
 Card component
 
+### Preview
+
+![Card](../screenshots/Card.png)
+
 ### Props
 
 | Prop | Type | Required | Description |
@@ -78,6 +86,10 @@ Card({
 
 Badge component
 
+### Preview
+
+![Badge](../screenshots/Badge-Success.png)
+
 ### Props
 
 | Prop | Type | Required | Description |
@@ -98,6 +110,10 @@ Badge({ /* props */ })
 ## Alert
 
 Alert component
+
+### Preview
+
+![Alert](../screenshots/Alert-Success.png)
 
 ### Props
 
@@ -123,6 +139,10 @@ Alert({
 ## Input
 
 Input component
+
+### Preview
+
+![Input](../screenshots/Input.png)
 
 ### Props
 
@@ -152,6 +172,10 @@ Input({ /* props */ })
 
 Avatar component
 
+### Preview
+
+![Avatar](../screenshots/Avatar.png)
+
 ### Props
 
 | Prop | Type | Required | Description |
@@ -173,6 +197,10 @@ Avatar({ /* props */ })
 
 Spinner component
 
+### Preview
+
+![Spinner](../screenshots/Spinner.png)
+
 ### Props
 
 | Prop | Type | Required | Description |
@@ -191,6 +219,10 @@ Spinner({ /* props */ })
 ## StatCard
 
 StatCard component
+
+### Preview
+
+![StatCard](../screenshots/StatCard.png)
 
 ### Props
 

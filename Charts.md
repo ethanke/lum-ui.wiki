@@ -19,6 +19,10 @@ Pure SVG chart components with zero dependencies.
 
 LineChart component
 
+### Preview
+
+![LineChart](../screenshots/LineChart.png)
+
 ### Props
 
 | Prop | Type | Required |
@@ -43,6 +47,10 @@ LineChart({
 ## BarChart
 
 BarChart component
+
+### Preview
+
+![BarChart](../screenshots/BarChart.png)
 
 ### Props
 
@@ -80,6 +88,10 @@ AreaChart({ /* props */ })
 
 DonutChart component
 
+### Preview
+
+![DonutChart](../screenshots/DonutChart.png)
+
 ### Props
 
 | Prop | Type | Required |
@@ -97,6 +109,10 @@ DonutChart({ /* props */ })
 ## GaugeChart
 
 GaugeChart component
+
+### Preview
+
+![GaugeChart](../screenshots/GaugeChart.png)
 
 ### Props
 
@@ -140,6 +156,10 @@ Sparkline({ /* props */ })
 ## ProgressBar
 
 ProgressBar component
+
+### Preview
+
+![ProgressBar](../screenshots/ProgressBar.png)
 
 ### Props
 
